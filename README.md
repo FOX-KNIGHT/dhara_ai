@@ -100,3 +100,7 @@ Using `NPM`:
 
 ```bash
 npm start
+
+## Architecture
+
+A Next.js 15 (App Router) agricultural dashboard. It integrates Google Genkit for AI-driven soil recommendations and Google Maps for geospatial farm tracking. The UI is built with Shadcn/UI and Tailwind CSS, featuring a custom internationalization context for English, Hindi, Odia, and Bengali.
